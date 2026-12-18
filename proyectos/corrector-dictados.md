@@ -1,14 +1,29 @@
 # Corrector automático de dictados
 
-Herramienta para profesores de idiomas que corrige dictados automáticamente a partir de las respuestas de Google Forms.
+**Corregir los dictados de un curso completo en minutos, con criterios iguales para todos y el tipo de error de cada alumno.**
 
-**Estado:** en uso · **Código:** privado
+Código privado · En uso
 
-## Qué hace
+---
 
-- Carga el texto correcto (PDF o texto) y las respuestas exportadas de Google Forms.
-- Compara palabra por palabra y clasifica cada error: palabra cambiada, ortografía o interferencia del español, gramática, palabra de más o palabra omitida.
-- Aplica un peso distinto a cada tipo de error y calcula la nota.
-- Lleva el seguimiento de la participación de cada alumno.
+## Por qué lo creé
 
-**Tecnologías:** Python, interfaz web.
+Un profesor de idiomas que toma dictados por Google Forms tiene que leer respuesta por respuesta, comparar con el texto original, contar errores y decidir cuánto descuenta cada uno. Con varios grupos, eso son horas por semana, y es fácil ser inconsistente entre un alumno y otro.
+
+## Qué cambió
+
+| Antes | Ahora |
+|---|---|
+| Leer cada respuesta a mano | Carga el archivo de Google Forms y corrige todo de una vez |
+| Criterio que cambia con el cansancio | El mismo criterio para todos |
+| Solo una nota | La nota y el tipo de error de cada alumno |
+| Seguimiento en papel | Registro de participación por alumno |
+
+## Cómo funciona
+
+1. Se carga el texto correcto (PDF o texto) y las respuestas exportadas de Google Forms.
+2. Compara palabra por palabra.
+3. Clasifica cada error en cinco tipos, con peso distinto: palabra cambiada, ortografía o interferencia de otro idioma, gramática, palabra de más y palabra omitida.
+4. Calcula la nota y muestra en qué falla cada alumno, para orientar la clase siguiente.
+
+**Tecnologías:** Python · interfaz web

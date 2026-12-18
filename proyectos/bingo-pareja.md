@@ -1,18 +1,33 @@
 # Bingo Pareja
 
-Bingo familiar online con un locutor de voz que anima la partida como en un bingo peruano de verdad.
+**El bingo familiar de siempre, jugado desde el celular y con un locutor de voz que anima la partida como en un bingo peruano de verdad.**
 
-**Estado:** en producción · **Código:** privado
+Código privado · En producción
 
-## Qué hace
+---
 
-- Salas en tiempo real: el organizador canta los números y los jugadores marcan sus cartillas desde el celular.
-- Locutor con voz sintética que anuncia cada número con frases, rimas y bromas personalizadas con el nombre de los jugadores.
-- Motor que decide qué decir según el momento de la partida, sin repetir frases.
-- Validación automática de ganadores.
+## Por qué lo creé
+
+El bingo en familia necesita cartillas impresas, alguien que cante los números y todos en el mismo lugar. Cantar 75 números con gracia cansa, se pierden números, hay discusiones sobre quién ganó y, si la familia está lejos, no se puede jugar.
+
+## Qué cambió
+
+| Antes | Ahora |
+|---|---|
+| Cartillas de papel | Cartillas en el celular de cada jugador |
+| Alguien cantando todos los números | Locutor de voz que canta y hace bromas |
+| Revisar a mano quién ganó | Validación automática del ganador |
+| Todos en la misma sala | Salas online en tiempo real, desde cualquier lugar |
+
+## Cómo funciona
+
+- **Salas en tiempo real.** El organizador crea la sala y los jugadores entran desde el celular.
+- **Locutor con voz sintética.** Anuncia cada número con rimas y frases típicas, y hace bromas personalizadas con el nombre de los jugadores.
+- **Motor del locutor.** Decide qué decir según el momento de la partida y no repite frases.
+- **Validación automática** de cartillas ganadoras.
 
 ## Cómo se construyó
 
-Proyecto desarrollado por varios agentes de IA en paralelo (Claude y Codex), con una documentación maestra que funciona como memoria compartida: especificación funcional, arquitectura, contratos del dominio y estado actual del desarrollo.
+Desarrollado por varios agentes de IA en paralelo (Claude y Codex), coordinados por una documentación maestra que funciona como memoria compartida: especificación, arquitectura, contratos del dominio y estado actual.
 
-**Tecnologías:** TypeScript, Supabase (base de datos y tiempo real), Vercel, síntesis de voz con IA.
+**Tecnologías:** TypeScript · Supabase (base de datos y tiempo real) · Vercel · Voz con IA

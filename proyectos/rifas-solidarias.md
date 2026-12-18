@@ -1,14 +1,28 @@
 # Rifas Solidarias
 
-Plataforma para organizar varias rifas al mismo tiempo, cada una con su propio enlace público, y sortearlas en vivo.
+**Organizar varias rifas a la vez sin planillas ni mensajes sueltos: cada rifa con su página, sus números en tiempo real y un sorteo en vivo transparente.**
 
-**Estado:** en desarrollo · **Código:** privado
+Código privado · En desarrollo
 
-## Qué hace
+---
 
-- **Panel de administración:** crear y editar rifas, marcar números vendidos, registrar compradores, premios, fecha y redes sociales.
-- **Página pública de cada rifa:** foto, descripción, premios, cuenta regresiva, números libres y vendidos, y dónde será la transmisión.
-- **Pantalla de sorteo en vivo:** para compartir en la transmisión o en un televisor.
-- Toda la interfaz en español para Perú.
+## Por qué la creé
 
-**Tecnologías:** TypeScript, PostgreSQL, Supabase.
+Una rifa solidaria suele manejarse con una foto de la grilla de números que se reenvía por WhatsApp, una planilla aparte para los compradores y un sorteo que no todos pueden ver. Se pierden pagos, se venden números dos veces y aparecen dudas sobre el sorteo.
+
+## Qué cambia
+
+| Antes | Con Rifas Solidarias |
+|---|---|
+| Foto de la grilla reenviada | Página pública con números libres y vendidos al día |
+| Planilla aparte de compradores | Compradores registrados en el panel |
+| Una rifa a la vez | Varias rifas en paralelo, cada una con su enlace |
+| Sorteo que pocos ven | Pantalla de sorteo en vivo para transmitir |
+
+## Cómo funciona
+
+- **Panel de administración:** crear rifas, marcar números vendidos, registrar compradores, premios, fecha y redes sociales.
+- **Página pública de cada rifa:** foto, premios, cuenta regresiva, números y enlace a la transmisión.
+- **Pantalla de sorteo en vivo** para compartir en la transmisión o en un televisor.
+
+**Tecnologías:** TypeScript · PostgreSQL · Supabase

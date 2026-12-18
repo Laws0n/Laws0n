@@ -1,17 +1,23 @@
 # Project Ludus
 
-Juego de PC en el que el jugador es entrenador de un robot: arma su robot con piezas y golpes ganados jugando, define la táctica antes de la pelea y lo ve luchar solo en una arena.
+**Un juego de PC donde no controlas al robot: lo entrenas, defines su táctica y lo ves pelear solo.**
 
-**Estado:** prototipo jugable (primera fase) · **Código:** privado
+Código privado · Prototipo jugable
+
+---
+
+## La idea
+
+En la mayoría de los juegos de pelea gana quien aprieta más rápido. En Ludus gana quien mejor prepara a su robot: el jugador es el entrenador. Arma su robot con piezas y golpes ganados jugando, define la estrategia antes del combate y lo ajusta entre rounds.
 
 ## Qué tiene hoy
 
-- Menú, tres clases de robot, pelea contra la computadora con estrategia oculta.
+- Menú, tres clases de robot y combate contra la computadora con estrategia oculta.
 - Garaje con varios robots, experiencia y repertorio de golpes.
-- Sonidos y tres idiomas (inglés, portugués y español).
+- Sonido y tres idiomas (inglés, portugués y español).
 
 ## Cómo se desarrolla
 
-Un agente de IA planifica y revisa, otro escribe código con instrucciones acotadas, y las decisiones de diseño quedan registradas en el proyecto. La IA también opera el editor de Unreal mediante MCP.
+Un agente de IA planifica, compila y revisa; otro escribe código con instrucciones acotadas. Las decisiones de diseño quedan registradas en el proyecto, y la IA también opera el editor de Unreal mediante MCP.
 
-**Tecnologías:** Unreal Engine 5, C++.
+**Tecnologías:** Unreal Engine 5 · C++

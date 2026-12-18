@@ -1,37 +1,66 @@
 # ClipOps Local
 
-Sistema de escritorio para producir cortes verticales de video a escala, sin depender de servicios en la nube. Todo corre en la computadora del usuario, con costo de software cercano a cero.
+**De un video largo a 30 cortes listos para publicar en unos 2 minutos, con pocos clics y sin pagar servicios en la nube.**
 
-**Estado:** en uso · **Código:** privado
+Código privado · En uso
 
-## Qué problema resuelve
+---
 
-Quien maneja canales de videos cortos (TikTok, Shorts, Reels, Kwai) pasa horas buscando los mejores momentos de videos largos, recortándolos, subtitulándolos y programando publicaciones. ClipOps hace ese trabajo de punta a punta.
+## Por qué lo creé
 
-## Cómo funciona
+Manejar varios canales de videos cortos significa ver horas de material, encontrar los mejores momentos, recortarlos, pasarlos a vertical, subtitularlos, escribir títulos y programar cada publicación en cada cuenta. Todo a mano. Es un trabajo repetitivo que consume el día entero y limita cuántos videos se pueden sacar.
+
+Las herramientas que hacen esto en la nube cobran por minuto procesado, suben tu material a servidores ajenos y no se integran con tus propias cuentas.
+
+## Qué cambió
+
+| Antes (a mano) | Ahora (ClipOps) |
+|---|---|
+| Ver todo el video para encontrar los momentos buenos | La IA lee la transcripción y propone los mejores cortes |
+| Recortar y reencuadrar cada clip en el editor | Reencuadre 9:16 automático siguiendo los rostros |
+| Escribir los subtítulos | Subtítulos animados generados palabra por palabra |
+| Pensar títulos, descripciones y hashtags | Generados por IA para cada corte |
+| Publicar cuenta por cuenta | Fila con calendario que publica sola en cada cuenta |
+| Pocos cortes por día | **~30 cortes de un video en ~2 minutos** |
+
+Todo corre en la computadora del usuario: el material no sale de la máquina y el costo de software es prácticamente cero.
+
+## Cómo funciona, parte por parte
 
 ```
-Videos → ingestión → transcripción (GPU) → IA elige los cortes → render 9:16
-       → revisión → fila y calendario → publicación → métricas → aprendizaje
+Video → Transcripción → IA elige cortes → Edición vertical → Revisión → Fila → Publicación → Métricas
 ```
 
-1. **Ingestión.** Importa archivos o carpetas, detecta duplicados y genera miniaturas.
-2. **Transcripción local.** Whisper en la GPU, con marca de tiempo por palabra. Cae a CPU si no hay GPU.
-3. **Detección de cortes.** Combina una heurística propia (gancho, energía, pausas, contexto) con un modelo de lenguaje, que puede ser local (Ollama) o en la nube. Elige los mejores momentos sin repetir tema.
-4. **Edición vertical automática.** Reencuadre siguiendo rostros, pantalla dividida cuando hablan dos personas, zoom sutil, subtítulos estilo karaoke, gancho inicial, logo, música y normalización de audio. Render acelerado por GPU.
-5. **Revisión rápida.** Se aprueba o rechaza cada corte con una tecla.
-6. **Publicación y métricas.** Fila con calendario, publicación por API o por dispositivo Android, y lectura de resultados para ajustar los próximos cortes.
+**1. Ingestión.** Se arrastra un video o una carpeta entera. El sistema detecta duplicados, lee la información técnica y genera miniaturas.
 
-## Arquitectura
+**2. Transcripción en la GPU.** Whisper transcribe con la marca de tiempo de cada palabra. Si no hay tarjeta de video, sigue en el procesador.
 
-- **Backend:** Python (FastAPI) con fila de trabajos persistente, dependencias entre tareas, reintentos y recuperación después de una caída.
-- **Interfaz:** React, en el navegador o como app de escritorio (Tauri), actualizada en tiempo real por WebSocket.
-- **Datos:** SQLite. Ningún servicio externo es obligatorio.
-- **Automatización:** reglas "si pasa X, hacer Y", programador de tareas y motor de scripts para dispositivos.
-- **Integración con IA:** servidor MCP para que un asistente de IA consulte la documentación y opere el sistema de forma segura.
+**3. Elección de los cortes.** Una heurística propia mide gancho, energía, pausas y contexto; un modelo de lenguaje (local con Ollama, o en la nube si se prefiere) evalúa el sentido. El sistema combina las dos notas, ajusta el inicio y el final a palabras completas y evita repetir el mismo tema.
+
+**4. Edición vertical automática.**
+- Reencuadre que sigue el rostro y no "arrastra" la imagen cuando cambia la cámara.
+- Pantalla dividida cuando hablan dos personas.
+- Zoom sutil en las frases importantes.
+- Subtítulos en estilo karaoke, resaltado o mínimo, según el nicho.
+- Gancho inicial, logo, música y volumen normalizado.
+- Render acelerado por la GPU.
+
+**5. Revisión con una tecla.** A aprueba y manda a la fila; R rechaza.
+
+**6. Publicación orquestada.** Cada corte va al nicho y a las cuentas que corresponden, en el horario definido, por API o por un celular Android conectado.
+
+**7. Métricas y aprendizaje.** Lee los resultados de cada publicación para mejorar la elección de los próximos cortes.
+
+## Lo que hay debajo
+
+- Backend en Python (FastAPI) con fila de trabajos persistente: si la computadora se apaga, retoma donde quedó.
+- Interfaz en React, en el navegador o como app de escritorio (Tauri), actualizada en tiempo real.
+- Base de datos SQLite; ningún servicio externo obligatorio.
+- Reglas de automatización tipo "si pasa X, hacer Y" y programador de tareas.
+- Servidor MCP para que un asistente de IA consulte y opere el sistema de forma controlada.
 
 ## Límites que definí
 
 Automatiza la producción y publicación propias. No genera interacción falsa, no crea cuentas en masa ni evade bloqueos de las plataformas.
 
-**Tecnologías:** Python, FastAPI, React, Tauri, SQLite, FFmpeg, faster-whisper, Ollama, ADB.
+**Tecnologías:** Python · FastAPI · React · Tauri · SQLite · FFmpeg · faster-whisper · Ollama · ADB

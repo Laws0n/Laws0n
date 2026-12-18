@@ -1,32 +1,49 @@
 # Estudio de narrativas con IA
 
-Estudio automatizado que convierte hechos reales (historia o noticias) en videos narrados y los publica solo, todos los días, en varias redes. Es la base de los canales *Isso Foi Real*, *This Was Real* y *Esto Fue Real*.
+**Un canal de videos que se produce y se publica solo: del tema elegido al video narrado, editado y publicado en cuatro redes, sin edición manual.**
 
-**Estado:** en producción · **Código:** privado
+Código privado · En producción
 
-## Qué hace
+---
 
-Por cada tema produce un video largo (16:9) y un video corto (9:16), con narración, subtítulos, música y miniatura, y en su momento llegó a hacerlo en tres idiomas (portugués, inglés y español). Después lo publica en YouTube, TikTok, Instagram y Facebook en el horario programado, y unas horas más tarde publica un carrusel de imágenes.
+## Por qué lo creé
 
-## Cómo está organizado
+Hacer un video narrado sobre un hecho real exige investigar, escribir el guion, grabar la narración, buscar imágenes, editar, hacer miniatura, subtitular y publicar en cada red. Para un solo video, eso es un día de trabajo. Para sostener un canal con publicaciones varias veces por semana y en más de un idioma, es imposible para una sola persona.
 
-El sistema funciona como un equipo donde cada papel lo cumple una IA o un robot:
+## Qué cambió
 
-| Papel | Qué hace |
+| Antes | Ahora |
 |---|---|
-| Guionista (IA) | Investiga el tema y entrega el guion con fuentes e imágenes |
-| Productor (IA) | Revisa el guion, genera la narración, monta, mezcla y hace las miniaturas |
-| Robots de publicación | Publican a la hora programada y reintentan si algo falla |
-| Creador | Elige temas y ajusta reglas |
+| Un día de trabajo por video | El creador elige el tema; el resto lo hace el sistema |
+| Un idioma | Llegó a producir en portugués, inglés y español |
+| Publicar a mano en cada red | Publicación automática en YouTube, TikTok, Instagram y Facebook a la hora programada |
+| Un formato | Por tema: video largo (16:9), video corto (9:16) y carrusel de imágenes |
+| Dependencia de una persona para todo | Un equipo de IAs con papeles definidos |
 
-El estado de cada tema vive en una planilla de producción, y cada etapa se revisa a sí misma antes de pasar a la siguiente. Las reglas editoriales están en un solo lugar: hechos reales con fuente, nada inventado y reconstrucciones siempre señaladas.
+Hoy alimenta los canales *Isso Foi Real*, *This Was Real* y *Esto Fue Real*.
 
-## Detalles técnicos
+## Cómo funciona, parte por parte
 
-- Narración con voz sintética, con control del consumo mensual del servicio.
+El sistema funciona como un pequeño estudio donde cada puesto lo ocupa una IA o un robot:
+
+**1. Tema.** El creador elige el tema (o aprueba uno propuesto con videos de referencia).
+
+**2. Guionista (IA).** Investiga, escribe el guion con fuentes y reúne las imágenes. Regla fija: hechos reales con fuente, nada inventado, y toda reconstrucción señalada.
+
+**3. Productor (IA).** Revisa el guion, genera la narración con voz sintética, monta el video, mezcla música y efectos, crea subtítulos y miniaturas, y lo pone en la fila.
+
+**4. Robots de publicación.** Publican a la hora programada y unas horas después el carrusel. Si algo falla, reintentan y registran el error.
+
+**5. Medición.** Los resultados de cada video ajustan las reglas de los próximos.
+
+Cada etapa revisa su propio trabajo antes de pasarlo. El estado de cada tema vive en una planilla, que es la única fuente de verdad para personas e IAs.
+
+## Lo que hay debajo
+
+- Narración con voz sintética y control del gasto mensual del servicio.
 - Montaje y render con FFmpeg y plantillas de video programáticas.
-- Transcripción para subtítulos con Whisper.
-- Publicación automática por API y por navegador, con registros y reparación de fallas.
-- Documentación pensada para que distintas IAs (Claude, Codex, ChatGPT) trabajen en el mismo proyecto sin pisarse.
+- Subtítulos con Whisper.
+- Publicación por API y por navegador automatizado, con registros y reparación de fallas.
+- Documentación pensada para que distintas IAs (Claude, Codex, ChatGPT) trabajen en el mismo proyecto sin contradecirse.
 
-**Tecnologías:** Python, Node.js, FFmpeg, Whisper, IA generativa (texto, voz e imagen), APIs de redes sociales.
+**Tecnologías:** Python · Node.js · FFmpeg · Whisper · IA generativa de texto, voz e imagen · APIs de redes sociales

@@ -12,17 +12,17 @@ Español, portugués, inglés básico.
 
 Todos son privados (clientes o uso propio). Aquí describo qué hacen; el código lo muestro en entrevista.
 
-| Proyecto | Descripción | Estado |
+| Proyecto | El problema | El resultado |
 |---|---|---|
-| [ClipOps Local](proyectos/clipops-local.md) | Produce cortes verticales a escala en el propio PC: transcripción en GPU, IA que elige los momentos, edición 9:16 automática y publicación | En uso |
-| [Estudio de narrativas](proyectos/estudio-narrativas.md) | Convierte hechos reales en videos narrados y los publica solo, todos los días, en cuatro redes | En producción |
-| [Cochera Libre](proyectos/cochera-libre.md) | App para que los vecinos de un edificio alquilen sus cocheras entre ellos, con verificación de propietarios | Completa, en uso |
-| [Bingo Pareja](proyectos/bingo-pareja.md) | Bingo online en tiempo real con locutor de voz | En producción |
-| [Corrector de dictados](proyectos/corrector-dictados.md) | Corrige dictados de Google Forms y clasifica los errores por tipo | En uso |
-| [Rifas Solidarias](proyectos/rifas-solidarias.md) | Varias rifas a la vez, con página pública y sorteo en vivo | En desarrollo |
-| [Panel de métricas](proyectos/panel-de-metricas.md) | Métricas de 12 cuentas en cuatro redes sociales en un solo lugar | En desarrollo |
-| [Project Ludus](proyectos/project-ludus.md) | Juego de robots entrenados por el jugador | Prototipo jugable |
+| [ClipOps Local](proyectos/clipops-local.md) | Hacer cortes para redes a mano consume el día entero | ~30 cortes de un video en ~2 minutos, publicados solos en cada cuenta, sin pagar nube |
+| [Estudio de narrativas](proyectos/estudio-narrativas.md) | Un video narrado lleva un día de trabajo | Canal que se produce y se publica solo en cuatro redes |
+| [Cochera Libre](proyectos/cochera-libre.md) | Alquilar cocheras entre vecinos dependía del chat y de la confianza | Reserva y pago en un minuto, con propietarios verificados |
+| [Bingo Pareja](proyectos/bingo-pareja.md) | El bingo familiar exige papel, alguien cantando y estar juntos | Bingo online con locutor de voz y ganador validado solo |
+| [Corrector de dictados](proyectos/corrector-dictados.md) | Corregir dictados a mano lleva horas y el criterio varía | Un curso corregido en minutos, con el tipo de error de cada alumno |
+| [Rifas Solidarias](proyectos/rifas-solidarias.md) | Rifas manejadas con fotos de grillas y planillas sueltas | Varias rifas en paralelo y sorteo en vivo transparente *(en desarrollo)* |
+| [Panel de métricas](proyectos/panel-de-metricas.md) | Doce paneles distintos para entender qué funciona | Todas las cuentas comparadas en una pantalla *(en desarrollo)* |
+| [Project Ludus](proyectos/project-ludus.md) | — | Juego de robots que el jugador entrena en lugar de controlar *(prototipo)* |
 
-Cada enlace abre una explicación de qué hace el proyecto y cómo está construido.
+Cada proyecto tiene su página: por qué existe, qué cambió y cómo funciona por dentro.
 
 Contacto: [LinkedIn](https://www.linkedin.com/in/william-lawson-ai/) · william.herdy@gmail.com

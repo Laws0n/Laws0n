@@ -17,6 +17,8 @@ Todos son privados (clientes o uso propio). Aquí describo qué hacen; el códig
 | [ClipOps Local](proyectos/clipops-local.md) | Hacer cortes para redes a mano consume el día entero | ~30 cortes de un video en ~2 minutos, publicados solos en cada cuenta, sin pagar nube |
 | [Estudio de narrativas](proyectos/estudio-narrativas.md) | Un video narrado lleva un día de trabajo | Canal que se produce y se publica solo en cuatro redes |
 | [Cochera Libre](proyectos/cochera-libre.md) | Alquilar cocheras entre vecinos dependía del chat y de la confianza | Reserva y pago en un minuto, con propietarios verificados |
+| [Shopee Video Studio](proyectos/shopee-video-studio.md) | Elegir productos, producir videos y publicarlos lleva horas por producto | Garimpo, validación de competencia, video con IA y publicación verificada desde el celular |
+| [FinanceFlow](proyectos/financeflow.md) | Las apps de finanzas obligan a usar su lógica, no la de la familia | Finanzas de pareja, tarjetas prestadas y gastos recurrentes organizados a nuestra manera |
 | [Bingo Pareja](proyectos/bingo-pareja.md) | El bingo familiar exige papel, alguien cantando y estar juntos | Bingo online con locutor de voz y ganador validado solo |
 | [Corrector de dictados](proyectos/corrector-dictados.md) | Corregir dictados a mano lleva horas y el criterio varía | Un curso corregido en minutos, con el tipo de error de cada alumno |
 | [Rifas Solidarias](proyectos/rifas-solidarias.md) | Rifas manejadas con fotos de grillas y planillas sueltas | Varias rifas en paralelo y sorteo en vivo transparente *(en desarrollo)* |

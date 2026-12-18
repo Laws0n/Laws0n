@@ -1,12 +1,23 @@
 ## William Lawson
 
-Ingeniero de Computación en Lima. Desarrollo sistemas web, automatizaciones e integraciones con IA.
+**Computer Engineer · AI-assisted development & automation.** I build production systems with AI coding agents (Claude Code, Codex, Gemini): one agent writes, another reviews, another tests. Based in Lima, Peru. *Details below in Spanish.*
 
-Últimamente trabajo con varios agentes de IA en el mismo proyecto: uno escribe el código, otro lo revisa y otro corre las pruebas. Antes de esto coordiné equipos de tecnología y trabajé en soporte técnico y seguridad informática.
+---
 
-Español, portugués, inglés básico.
+Ingeniero de Computación, brasileño, vivo en Lima (Perú). Diseño y entrego sistemas completos —web, automatización y video con IA— trabajando con agentes de IA como equipo de desarrollo. Antes coordiné equipos de tecnología y trabajé en soporte técnico y seguridad informática.
 
-**Uso a diario:** Python, TypeScript, React, Next.js, Supabase/PostgreSQL, Vercel, n8n, PowerShell.
+Español y portugués · inglés básico.
+
+### Cómo trabajo
+
+- **Desarrollo con agentes de IA:** Claude Code como agente principal; Codex y Gemini/Antigravity como segundos agentes para revisión, pruebas y tareas en paralelo.
+- **Orquestación:** documentación maestra que sirve de memoria compartida entre agentes, decisiones registradas y tareas acotadas por agente.
+- **Integración de IA en productos:** MCP, modelos locales (Ollama, Whisper), APIs de LLM, voz e imagen generativa.
+- **Automatización:** n8n, scripts, robots de publicación y control de dispositivos Android.
+
+### Tecnologías
+
+Python · TypeScript · JavaScript · React · Next.js · Node.js · FastAPI · Supabase/PostgreSQL · SQLite · Vercel · FFmpeg · Unreal Engine (C++) · PowerShell
 
 ### Proyectos
 

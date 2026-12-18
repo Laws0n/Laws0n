@@ -6,6 +6,10 @@ Código privado · En desarrollo
 
 ---
 
+## Qué es
+
+Es una plataforma web para organizar rifas: por ejemplo, una rifa solidaria para ayudar a alguien o una rifa de un premio entre conocidos. El organizador crea una o varias rifas al mismo tiempo, cada una con su página pública para compartir por WhatsApp o redes, donde se ven los premios, los números libres y vendidos y la fecha del sorteo. El día del sorteo, una pantalla especial lo muestra en vivo para que todos lo vean.
+
 ## Por qué la creé
 
 Una rifa solidaria suele manejarse con una foto de la grilla de números que se reenvía por WhatsApp, una planilla aparte para los compradores y un sorteo que no todos pueden ver. Se pierden pagos, se venden números dos veces y aparecen dudas sobre el sorteo.

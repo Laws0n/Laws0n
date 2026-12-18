@@ -6,6 +6,10 @@ Código privado · En uso
 
 ---
 
+## Qué es
+
+Es una aplicación web de finanzas personales y familiares, hecha a la medida de cómo se manejan los gastos en casa. La usamos en pareja: registra ingresos y gastos, tarjetas propias y tarjetas prestadas de terceros, gastos que se repiten cada mes y montos pendientes, y muestra cómo va a cerrar el mes. Cada persona entra con su cuenta y ve lo que comparte con la otra.
+
 ## Por qué lo creé
 
 Las apps de finanzas del mercado obligan a usar su lógica: sus categorías, su forma de registrar tarjetas, un usuario por cuenta. La vida real de una familia no encaja ahí:

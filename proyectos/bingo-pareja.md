@@ -6,6 +6,10 @@ Código privado · En producción
 
 ---
 
+## Qué es
+
+Es un bingo para jugar en familia o con amigos desde el celular. Una persona organiza la partida y los demás entran a la sala con su cartilla en el teléfono, estén donde estén. Un locutor con voz generada por IA canta los números con rimas y bromas, como en un bingo tradicional peruano, y el sistema verifica solo quién ganó.
+
 ## Por qué lo creé
 
 El bingo en familia necesita cartillas impresas, alguien que cante los números y todos en el mismo lugar. Cantar 75 números con gracia cansa, se pierden números, hay discusiones sobre quién ganó y, si la familia está lejos, no se puede jugar.

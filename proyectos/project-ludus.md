@@ -6,6 +6,10 @@ Código privado · Prototipo jugable
 
 ---
 
+## Qué es
+
+Es un videojuego para PC, hecho en Unreal Engine 5. El jugador no controla al robot en la pelea: es su entrenador. Lo arma, elige sus golpes y su estrategia, y lo ve luchar solo en una arena. Entre rounds puede ajustar la táctica. Es un proyecto propio de desarrollo de juegos, hoy en fase de prototipo jugable.
+
 ## La idea
 
 En la mayoría de los juegos de pelea gana quien aprieta más rápido. En Ludus gana quien mejor prepara a su robot: el jugador es el entrenador. Arma su robot con piezas y golpes ganados jugando, define la estrategia antes del combate y lo ajusta entre rounds.

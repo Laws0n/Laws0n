@@ -6,6 +6,12 @@ Código privado · En uso
 
 ---
 
+## Qué es
+
+Es un programa de escritorio para quien publica videos cortos en redes sociales (TikTok, YouTube Shorts, Instagram Reels, Kwai). Se le entrega un video largo —una entrevista, un podcast, una clase, una transmisión— y el sistema encuentra solo los mejores momentos, los convierte en videos verticales listos para redes, con subtítulos y edición, y los programa para publicarse en las cuentas correctas.
+
+Todo corre en la propia computadora: no hay que subir el material a ningún servicio ni pagar por minuto procesado.
+
 ## Por qué lo creé
 
 Manejar varios canales de videos cortos significa ver horas de material, encontrar los mejores momentos, recortarlos, pasarlos a vertical, subtitularlos, escribir títulos y programar cada publicación en cada cuenta. Todo a mano. Es un trabajo repetitivo que consume el día entero y limita cuántos videos se pueden sacar.

@@ -6,6 +6,10 @@ Código privado · En uso
 
 ---
 
+## Qué es
+
+Es una herramienta para profesores de idiomas. El profesor toma el dictado con Google Forms, descarga las respuestas y carga el archivo en el sistema junto con el texto original. El programa corrige a todos los alumnos de una vez, explica qué tipo de error cometió cada uno y calcula la nota con el mismo criterio para todos.
+
 ## Por qué lo creé
 
 Un profesor de idiomas que toma dictados por Google Forms tiene que leer respuesta por respuesta, comparar con el texto original, contar errores y decidir cuánto descuenta cada uno. Con varios grupos, eso son horas por semana, y es fácil ser inconsistente entre un alumno y otro.

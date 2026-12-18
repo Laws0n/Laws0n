@@ -6,6 +6,10 @@ Código privado · Completa y en uso
 
 ---
 
+## Qué es
+
+Es una aplicación para el celular, pensada para un edificio residencial, donde los propietarios ponen en alquiler su cochera (estacionamiento) cuando no la usan y los demás vecinos la reservan por horas, por noche o por días. Muestra el estacionamiento en 3D con lo que está libre, permite reservar y pagar en el momento, y tiene un sistema de verificación para que solo el verdadero dueño pueda ofrecer una cochera. La administración y el conserje también tienen su propio acceso.
+
 ## Por qué la creé
 
 En un edificio siempre pasa lo mismo: unos propietarios no usan su cochera (viajan, no tienen auto o la dejan libre de día) y otros vecinos necesitan una por unas horas, una noche o unos días. Todo se resolvía con un "¿alguien tiene cochera hoy?" en el chat del edificio.

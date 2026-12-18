@@ -6,6 +6,10 @@ Código privado · En uso · Proyecto heredado y ampliado
 
 ---
 
+## Qué es
+
+Es un programa para Windows para quien trabaja como afiliado de Shopee: personas que ganan una comisión recomendando productos en videos cortos. El sistema busca productos con buena comisión, revisa si ya hay demasiados videos de otros afiliados sobre ese producto, genera el video con inteligencia artificial y lo publica desde un celular Android conectado a la computadora, con el producto vinculado.
+
 ## Origen
 
 La primera versión la recibí de un amigo y la seguimos desarrollando juntos. A partir de esa base, la amplié con el garimpo de productos y precios, la validación de la competencia, la revisión automática y la publicación verificada.

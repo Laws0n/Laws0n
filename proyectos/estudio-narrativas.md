@@ -8,7 +8,7 @@ Código privado · En producción
 
 ## Qué es
 
-Es un sistema que produce y publica videos narrados sobre hechos reales —episodios de la historia y noticias— casi sin intervención humana. El creador elige el tema; a partir de ahí, inteligencias artificiales investigan, escriben el guion, generan la narración, editan el video, crean la miniatura y lo publican en YouTube, TikTok, Instagram y Facebook a la hora programada.
+Es un sistema que produce y publica videos narrados sobre hechos reales, como episodios de la historia y noticias, casi sin intervención humana. El creador elige el tema. A partir de ahí, inteligencias artificiales investigan, escriben el guion, generan la narración, editan el video, crean la miniatura y lo publican en YouTube, TikTok, Instagram y Facebook a la hora programada.
 
 Es la base de un canal de divulgación real, y está pensado para sostener publicaciones varias veces por semana sin un equipo de edición.
 
@@ -20,7 +20,7 @@ Hacer un video narrado sobre un hecho real exige investigar, escribir el guion, 
 
 | Antes | Ahora |
 |---|---|
-| Un día de trabajo por video | El creador elige el tema; el resto lo hace el sistema |
+| Un día de trabajo por video | El creador elige el tema. El resto lo hace el sistema |
 | Un idioma | Llegó a producir en portugués, inglés y español |
 | Publicar a mano en cada red | Publicación automática en YouTube, TikTok, Instagram y Facebook a la hora programada |
 | Un formato | Por tema: video largo (16:9), video corto (9:16) y carrusel de imágenes |

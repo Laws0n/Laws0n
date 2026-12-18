@@ -17,7 +17,7 @@ La primera versión la recibí de un amigo y la seguimos desarrollando juntos. A
 ## El problema
 
 Trabajar como afiliado con videos cortos tiene tres cuellos de botella:
-1. **Elegir qué promocionar.** Hay miles de productos; la mayoría no vende o ya está saturada.
+1. **Elegir qué promocionar.** Hay miles de productos. La mayoría no vende o ya está saturada.
 2. **Producir el video.** Grabar, editar y narrar cada producto lleva tiempo.
 3. **Publicar bien.** Leyenda, producto vinculado y etiqueta de contenido con IA, uno por uno, desde el celular.
 
@@ -26,7 +26,7 @@ Trabajar como afiliado con videos cortos tiene tres cuellos de botella:
 | Antes | Con el estudio |
 |---|---|
 | Buscar productos a ojo | Garimpo por nicho en el portal de afiliados, con precios y comisión |
-| Adivinar si un producto está saturado | El celular cuenta los videos de la competencia; solo el producto validado pasa |
+| Adivinar si un producto está saturado | El celular cuenta los videos de la competencia. Solo el producto validado pasa |
 | Grabar y editar cada video | Video generado con IA a partir del producto, con guion y voz |
 | Revisar todo a mano | Un revisor automático da su opinión antes de publicar |
 | Publicar uno por uno | Publicación desde el celular con leyenda, producto vinculado y etiqueta de IA, y verificación de que quedó en el perfil |
@@ -41,7 +41,7 @@ Trabajar como afiliado con videos cortos tiene tres cuellos de botella:
 
 **4. Fila de producción.** Los videos se generan en fila, con control del consumo de créditos del servicio de video.
 
-**5. Revisión.** Un revisor automático evalúa cada video; la decisión final es humana.
+**5. Revisión.** Un revisor automático evalúa cada video. La decisión final es humana.
 
 **6. Publicación.** El sistema maneja el celular para publicar con todos los datos, y después confirma en el perfil que el video está publicado. Avisos opcionales por Telegram.
 

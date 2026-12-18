@@ -25,7 +25,7 @@ Eso traía problemas reales:
 | Antes (chat del edificio) | Ahora (Cochera Libre) |
 |---|---|
 | Preguntar y esperar respuesta | Ver en un plano 3D qué está libre y reservar al instante |
-| Negociar precio cada vez | Precio fijado por el dueño; el sistema aplica la tarifa más barata (hora, noche o día) |
+| Negociar precio cada vez | Precio fijado por el dueño. El sistema aplica la tarifa más barata (hora, noche o día) |
 | Confiar en la palabra de quien ofrece | Propietario verificado con documento y comparado con el padrón |
 | Sin registro para la administración | Historial completo y reporte de inquilinos y períodos |
 | El conserje no sabe quién entra | Lista de autos autorizados en su celular |
@@ -34,7 +34,7 @@ Eso traía problemas reales:
 
 **Para quien necesita una cochera.** Pone fecha y hora de entrada y salida, ve el estacionamiento en 3D (verde lo libre, un auto en lo ocupado), ordena por precio, piso o ancho, reserva y paga por Yape o Plin. Recibe su pase en el momento. Si no hay nada libre, publica un pedido que llega a los propietarios.
 
-**Para el propietario.** Elige cómo alquila: solo las fechas que abra (por ejemplo, cuando viaja) o siempre, menos lo que cierre. Define precios por hora, noche y día. Recibe el pago directo en su celular; la app no toca el dinero.
+**Para el propietario.** Elige cómo alquila: solo las fechas que abra (por ejemplo, cuando viaja) o siempre, menos lo que cierre. Define precios por hora, noche y día. Recibe el pago directo en su celular. La app no toca el dinero.
 
 **Para el conserje.** Ve la lista de autos autorizados para entrar.
 

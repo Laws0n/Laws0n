@@ -4,13 +4,13 @@
 
 ---
 
-Ingeniero de Computación, brasileño, vivo en Lima (Perú). Diseño y entrego sistemas completos —web, automatización y video con IA— trabajando con agentes de IA como equipo de desarrollo. Antes coordiné equipos de tecnología y trabajé en soporte técnico y seguridad informática.
+Ingeniero de Computación, brasileño, vivo en Lima (Perú). Diseño y entrego sistemas completos (web, automatización y video con IA) trabajando con agentes de IA como equipo de desarrollo. Antes coordiné equipos de tecnología y trabajé en soporte técnico y seguridad informática.
 
 Español y portugués · inglés básico.
 
 ### Cómo trabajo
 
-- **Desarrollo con agentes de IA:** Claude Code como agente principal; Codex y Gemini/Antigravity como segundos agentes para revisión, pruebas y tareas en paralelo.
+- **Desarrollo con agentes de IA:** Claude Code como agente principal. Codex y Gemini/Antigravity como segundos agentes para revisión, pruebas y tareas en paralelo.
 - **Orquestación:** documentación maestra que sirve de memoria compartida entre agentes, decisiones registradas y tareas acotadas por agente.
 - **Integración de IA en productos:** MCP, modelos locales (Ollama, Whisper), APIs de LLM, voz e imagen generativa.
 - **Automatización:** n8n, scripts, robots de publicación y control de dispositivos Android.
@@ -21,7 +21,7 @@ Python · TypeScript · JavaScript · React · Next.js · Node.js · FastAPI · 
 
 ### Proyectos
 
-Todos son privados (clientes o uso propio). Aquí describo qué hacen; el código lo muestro en entrevista.
+Todos son privados (clientes o uso propio). Aquí describo qué hacen. El código lo muestro en entrevista.
 
 | Proyecto | El problema | El resultado |
 |---|---|---|
@@ -34,7 +34,7 @@ Todos son privados (clientes o uso propio). Aquí describo qué hacen; el códig
 | [Corrector de dictados](proyectos/corrector-dictados.md) | Corregir dictados a mano lleva horas y el criterio varía | Un curso corregido en minutos, con el tipo de error de cada alumno |
 | [Rifas Solidarias](proyectos/rifas-solidarias.md) | Rifas manejadas con fotos de grillas y planillas sueltas | Varias rifas en paralelo y sorteo en vivo transparente *(en desarrollo)* |
 | [Panel de métricas](proyectos/panel-de-metricas.md) | Doce paneles distintos para entender qué funciona | Todas las cuentas comparadas en una pantalla *(en desarrollo)* |
-| [Project Ludus](proyectos/project-ludus.md) | — | Juego de robots que el jugador entrena en lugar de controlar *(prototipo)* |
+| [Project Ludus](proyectos/project-ludus.md) | Los juegos de pelea premian los reflejos, no la estrategia | Juego de robots que el jugador entrena en lugar de controlar *(prototipo)* |
 
 Cada proyecto tiene su página: por qué existe, qué cambió y cómo funciona por dentro.
 

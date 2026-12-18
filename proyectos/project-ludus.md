@@ -22,6 +22,6 @@ En la mayoría de los juegos de pelea gana quien aprieta más rápido. En Ludus 
 
 ## Cómo se desarrolla
 
-Un agente de IA planifica, compila y revisa; otro escribe código con instrucciones acotadas. Las decisiones de diseño quedan registradas en el proyecto, y la IA también opera el editor de Unreal mediante MCP.
+Un agente de IA planifica, compila y revisa. Otro escribe código con instrucciones acotadas. Las decisiones de diseño quedan registradas en el proyecto, y la IA también opera el editor de Unreal mediante MCP.
 
 **Tecnologías:** Unreal Engine 5 · C++

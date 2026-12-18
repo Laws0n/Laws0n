@@ -8,7 +8,7 @@ Código privado · En uso
 
 ## Qué es
 
-Es un programa de escritorio para quien publica videos cortos en redes sociales (TikTok, YouTube Shorts, Instagram Reels, Kwai). Se le entrega un video largo —una entrevista, un podcast, una clase, una transmisión— y el sistema encuentra solo los mejores momentos, los convierte en videos verticales listos para redes, con subtítulos y edición, y los programa para publicarse en las cuentas correctas.
+Es un programa de escritorio para quien publica videos cortos en redes sociales (TikTok, YouTube Shorts, Instagram Reels, Kwai). Se le entrega un video largo, como una entrevista, un podcast, una clase o una transmisión, y el sistema encuentra solo los mejores momentos, los convierte en videos verticales listos para redes, con subtítulos y edición, y los programa para publicarse en las cuentas correctas.
 
 Todo corre en la propia computadora: no hay que subir el material a ningún servicio ni pagar por minuto procesado.
 
@@ -41,7 +41,7 @@ Video → Transcripción → IA elige cortes → Edición vertical → Revisión
 
 **2. Transcripción en la GPU.** Whisper transcribe con la marca de tiempo de cada palabra. Si no hay tarjeta de video, sigue en el procesador.
 
-**3. Elección de los cortes.** Una heurística propia mide gancho, energía, pausas y contexto; un modelo de lenguaje (local con Ollama, o en la nube si se prefiere) evalúa el sentido. El sistema combina las dos notas, ajusta el inicio y el final a palabras completas y evita repetir el mismo tema.
+**3. Elección de los cortes.** Una heurística propia mide gancho, energía, pausas y contexto. Un modelo de lenguaje (local con Ollama, o en la nube si se prefiere) evalúa el sentido. El sistema combina las dos notas, ajusta el inicio y el final a palabras completas y evita repetir el mismo tema.
 
 **4. Edición vertical automática.**
 - Reencuadre que sigue el rostro y no "arrastra" la imagen cuando cambia la cámara.
@@ -51,7 +51,7 @@ Video → Transcripción → IA elige cortes → Edición vertical → Revisión
 - Gancho inicial, logo, música y volumen normalizado.
 - Render acelerado por la GPU.
 
-**5. Revisión con una tecla.** A aprueba y manda a la fila; R rechaza.
+**5. Revisión con una tecla.** A aprueba y manda a la fila. R rechaza.
 
 **6. Publicación orquestada.** Cada corte va al nicho y a las cuentas que corresponden, en el horario definido, por API o por un celular Android conectado.
 
@@ -61,7 +61,7 @@ Video → Transcripción → IA elige cortes → Edición vertical → Revisión
 
 - Backend en Python (FastAPI) con fila de trabajos persistente: si la computadora se apaga, retoma donde quedó.
 - Interfaz en React, en el navegador o como app de escritorio (Tauri), actualizada en tiempo real.
-- Base de datos SQLite; ningún servicio externo obligatorio.
+- Base de datos SQLite. Ningún servicio externo obligatorio.
 - Reglas de automatización tipo "si pasa X, hacer Y" y programador de tareas.
 - Servidor MCP para que un asistente de IA consulte y opere el sistema de forma controlada.
 

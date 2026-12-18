@@ -55,5 +55,3 @@ Experiencia coordinando pequeños equipos de tecnología, soporte técnico y cib
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Laws0n&layout=compact&hide_border=true" height="160">
 </p>
 
----
-<p align="center"><i>Abierto a oportunidades en IA, automatización, desarrollo y coordinación de TI — Lima o remoto.</i></p>

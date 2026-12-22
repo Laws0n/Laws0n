@@ -25,6 +25,7 @@ Todos son privados (clientes o uso propio). Aquí describo qué hacen. El códig
 
 | Proyecto | El problema | El resultado |
 |---|---|---|
+| [FalaAI](proyectos/falaai.md) | Preparar, corregir y seguir evaluaciones de idiomas consume horas | Plataforma en producción ([falaai.net](https://falaai.net)) con más de 80 alumnos y más de 600 evaluaciones entregadas |
 | [ClipOps Local](proyectos/clipops-local.md) | Hacer cortes para redes a mano consume el día entero | ~30 cortes de un video en ~2 minutos, publicados solos en cada cuenta, sin pagar nube |
 | [Estudio de narrativas](proyectos/estudio-narrativas.md) | Un video narrado lleva un día de trabajo | Canal que se produce y se publica solo en cuatro redes |
 | [Cochera Libre](proyectos/cochera-libre.md) | Alquilar cocheras entre vecinos dependía del chat y de la confianza | Reserva y pago en un minuto, con propietarios verificados |
